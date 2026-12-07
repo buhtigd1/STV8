@@ -782,6 +782,22 @@ http://193.47.62.50/hls/JJJJAAAQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/14830711_tsc.m3u8
 
+#EXTINF:-1 tvg-id="755" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",00:30 - 03:00 - LaLiga: Getafe vs Valencia - DAZN SPORTS - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fef1c840997e8044eac7140457469e2:45daa0e4798a2388811038959a9e52af
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/39domrgqek/out/v1/f507c63a74b74f048e9fe40368ca7b08/cenc.mpd
+
+#EXTINF:-1 tvg-id="755" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",00:30 - 03:00 - LaLiga: Getafe vs Valencia - beIN ENGLISH - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
 #EXTINF:-1 tvg-id="755" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",00:30 - 03:00 - LaLiga: Getafe vs Valencia - PREMIER SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -812,6 +828,14 @@ http://193.47.62.55/hls/ACCCC.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/90865415_tsc.m3u8
 
+#EXTINF:-1 tvg-id="755" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",00:30 - 03:00 - LaLiga: Getafe vs Valencia - ESPN DEPORTES - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
 #EXTINF:-1 tvg-id="793" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19/image/dark" group-title="07-12-2026",00:30 - 03:00 - FA Cup: Parkway vs Barnet - TNT SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -828,27 +852,45 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/JTTTQQQQAAA.m3u8
 
-#EXTINF:-1 tvg-id="989" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="07-12-2026",01:00 - 03:30 - Liga Portugal Betclic: Estoril vs Vitória - beIN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-id="989" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="07-12-2026",01:00 - 03:30 - Liga Portugal Betclic: Estoril vs Vitória - CN SERVER HD
+#EXTINF:-1 tvg-id="989" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="07-12-2026",01:00 - 03:30 - Liga Portugal Betclic: Estoril vs Vitória - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/75915087_tsc.m3u8
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/QAQAQAQ.m3u8
 
-#EXTINF:-1 tvg-id="989" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="07-12-2026",01:00 - 03:30 - Liga Portugal Betclic: Estoril vs Vitória - D SPORTS - AQ
+#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - PARAMOUNT+ - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a1ef4ebbfa97942ddb1371ec9b1b969b:b6c549ec7b3ad6710c0f9c2e16e6f22d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd
+
+#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - FUBO SPORTS - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=76ac56528d9c61a91d1d91ce2ffba95d:13c791258374e7ecfe7f4eddc2e59c66
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olcm1rgap9/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd
+
+#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - DAZN SPORTS - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad16f6a2acd943d1c0d70594d25ab1f3:65728b488a561f79dace611d83067f61
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd
+
+#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - PEACOCK TV - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=16f50738c46fc3c5d83ddc1c94b97ffb:900f08c7a28c0b2ce464f15185fb2a4c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppwmdxsnxi/out/v1/ef863de7e55f46bc850ab8b416425e6c/cenc.mpd
 
 #EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - beIN ENGLISH - AQ
 #KODIPROP:inputstream=inputstream.adaptive
@@ -880,7 +922,7 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/AA444AAAQQQ.m3u8
+http://193.47.62.41/hls/G5555.m3u8
 
 #EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - CN SERVER HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -888,11 +930,17 @@ http://193.47.62.41/hls/AA444AAAQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/16226575_tsc.m3u8
 
-#EXTINF:-1 tvg-id="826" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="07-12-2026",02:45 - 05:15 - Ligue 1: Marseille vs Nice - beIN EXTRA HD
+#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="07-12-2026",02:45 - 05:15 - Serie A: Milan vs Parma - GHD SPORTS SD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozillasky
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://live01-cn-ali.kdptepw.cn/live/93663044_tsc.m3u8
+
+#EXTINF:-1 tvg-id="826" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="07-12-2026",02:45 - 05:15 - Ligue 1: Marseille vs Nice - GHD SPORTS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550952_gqzm.m3u8?auth_key=1796589618-0-0-b4298dba1245d7514e57a9263a6db684&token=f92748d30d1fdf51&device=4&platform=rrty
 
 #EXTINF:-1 tvg-id="826" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="07-12-2026",02:45 - 05:15 - Ligue 1: Marseille vs Nice - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -900,13 +948,21 @@ https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.41/hls/AA444A.m3u8
+http://193.47.62.59/hls/G5555A.m3u8
 
 #EXTINF:-1 tvg-id="826" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="07-12-2026",02:45 - 05:15 - Ligue 1: Marseille vs Nice - CN SERVER HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/97885009_tsc.m3u8
+
+#EXTINF:-1 tvg-id="757" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",03:00 - 05:30 - LaLiga: Atlético Madrid vs Real Betis - beIN ENGLISH - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
 #EXTINF:-1 tvg-id="757" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",03:00 - 05:30 - LaLiga: Atlético Madrid vs Real Betis - PREMIER SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
@@ -932,6 +988,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
+#EXTINF:-1 tvg-id="757" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",03:00 - 05:30 - LaLiga: Atlético Madrid vs Real Betis - ESPN DEPORTES - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
 #EXTINF:-1 tvg-id="757" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",03:00 - 05:30 - LaLiga: Atlético Madrid vs Real Betis - CN SERVER HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -944,7 +1008,13 @@ https://live05.yefpwmc.app/live/08552895_tsc.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/GNNNAAAAA.m3u8
+http://193.47.62.55/hls/BOBOBOqQQQ.m3u8
+
+#EXTINF:-1 tvg-id="757" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="07-12-2026",03:00 - 05:30 - LaLiga: Atlético Madrid vs Real Betis - GHD SPORTS SD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8
 
 #EXTINF:-1 tvg-id="1063" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="07-12-2026",03:30 - 06:00 - Liga Portugal Betclic: Famalicão vs Académico Viseu - Sport Digital Fussball - AQ
 #KODIPROP:inputstream=inputstream.adaptive
@@ -959,15 +1029,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/87547578_tsc.m3u8
-
-#EXTINF:-1 tvg-id="1063" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="07-12-2026",03:30 - 06:00 - Liga Portugal Betclic: Famalicão vs Académico Viseu - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/GRRRAAQQQQA.m3u8
+https://live05.yefpwmc.app/live/07808742_tsc.m3u8
 
 #EXTINF:-1 tvg-id="14" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18833/image/dark" group-title="07-12-2026",18:30 - 02:00 - BANGLADESH TOUR OF SOUTH AFRICA: SA vs BAN - Willow Cricbuzz AQ
 #KODIPROP:inputstream=inputstream.adaptive
